@@ -4,3 +4,4 @@ Welcome to the punge wiki!
 - YouTube search built in
 - Spotify monthly listener listed for artist
 - Playlist images (and playlists lol)
+- Rich discord presence 
